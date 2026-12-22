@@ -6,19 +6,19 @@ const cards = [
     title: 'Discover SM UK',
     body: 'Learn about SM UK Social Enterprise and the work we do.',
     href: WEBSITE_URL,
-    accent: 'bg-brand-pink',
+    accent: 'bg-brand-orange',
   },
   {
     title: 'See the latest updates',
     body: 'Find our newest updates together on the website.',
     href: WEBSITE_URL,
-    accent: 'bg-brand-orange',
+    accent: 'bg-brand-blue',
   },
   {
     title: 'Check the live broadcast board',
     body: 'Go straight to the live broadcast board on our website.',
     href: BROADCAST_URL,
-    accent: 'bg-brand-teal',
+    accent: 'bg-brand-blue',
   },
 ]
 
@@ -33,7 +33,7 @@ export function ExploreCards() {
           <li key={card.title}>
             <a
               href={card.href}
-              className="group flex h-full flex-col gap-3 overflow-hidden rounded-2xl border border-border bg-card p-6 transition-colors hover:border-foreground/40 md:p-7"
+              className="group flex h-full flex-col gap-3 overflow-hidden rounded-2xl border border-border bg-card p-6 transition-colors hover:border-brand-orange md:p-7"
             >
               <span aria-hidden="true" className={`h-1.5 w-10 rounded-full ${card.accent}`} />
               <span className="flex items-start justify-between gap-3">

@@ -16,7 +16,7 @@ export function SiteFooter() {
           />
           <p className="font-heading text-lg font-bold">Summer Madness UK</p>
         </div>
-        <a href={WEBSITE_URL} className="font-semibold text-foreground underline underline-offset-4 hover:text-brand-teal">
+        <a href={WEBSITE_URL} className="font-semibold text-foreground underline underline-offset-4 hover:text-brand-orange-light">
           Visit our website
         </a>
       </div>
