@@ -22,7 +22,7 @@ export function SiteFooter() {
             className="size-14 shrink-0 rounded-md border border-brand-orange-border"
           />
           <div className="flex flex-col gap-1">
-            <p className="font-heading text-xl font-bold uppercase tracking-wide">SM UK Social Enterprise</p>
+            <p className="font-heading text-xl font-bold tracking-wide">SM UK Non Profit &amp; Social Enterprise</p>
             <a href={WEBSITE_URL} className="text-foreground underline underline-offset-4 hover:text-brand-orange-light">
               Visit our website
             </a>
