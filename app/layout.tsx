@@ -10,7 +10,7 @@ const bricolage = Bricolage_Grotesque({
 const dmSans = DM_Sans({ subsets: ['latin'], variable: '--font-dm-sans' })
 
 export const metadata: Metadata = {
-  title: 'Our new website is live | Summer Madness UK',
+  title: 'Our new website is live | SM UK Social Enterprise',
   description:
     'Explore SM UK Social Enterprise online, discover what we do, and find the latest updates in one place.',
   icons: { icon: '/images/smuk-logo.jpg', apple: '/images/smuk-logo.jpg' },

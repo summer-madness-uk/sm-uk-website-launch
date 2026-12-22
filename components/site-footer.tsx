@@ -14,7 +14,7 @@ export function SiteFooter() {
             height={48}
             className="size-12 rounded-lg ring-1 ring-brand-orange/60"
           />
-          <p className="font-heading text-lg font-bold">Summer Madness UK</p>
+          <p className="font-heading text-lg font-bold">SM UK Social Enterprise</p>
         </div>
         <a href={WEBSITE_URL} className="font-semibold text-foreground underline underline-offset-4 hover:text-brand-orange-light">
           Visit our website

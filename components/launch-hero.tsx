@@ -7,7 +7,7 @@ export function LaunchHero() {
       <div className="flex max-w-3xl flex-col items-start gap-6">
         <p className="animate-rise inline-flex items-center gap-2 rounded-full border border-brand-blue-border bg-card px-4 py-1.5 text-sm font-semibold tracking-wide text-foreground">
           <span aria-hidden="true" className="brand-gradient size-2 rounded-full" />
-          Summer Madness UK · Website Launch
+          SM UK · Website Launch
         </p>
 
         <h1

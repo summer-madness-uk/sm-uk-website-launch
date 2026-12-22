@@ -3,4 +3,4 @@ export const WEBSITE_URL =
 
 export const BROADCAST_URL = 'https://smuk-social-enterprise.netlify.app/#bda-sdr'
 
-export const LOGO_ALT = 'Summer Madness UK logo'
+export const LOGO_ALT = 'SM UK brand logo'
