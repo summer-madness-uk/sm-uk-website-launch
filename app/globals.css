@@ -3,8 +3,12 @@
 @import 'shadcn/tailwind.css';
 
 @theme inline {
-  --font-sans: var(--font-dm-sans), 'DM Sans', system-ui, sans-serif;
-  --font-heading: var(--font-bricolage), 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-sans: var(--font-barlow), 'Barlow', system-ui, sans-serif;
+  --font-heading: var(--font-barlow-condensed), 'Barlow Condensed', system-ui, sans-serif;
+  --color-brand-orange-soft: var(--brand-orange-soft);
+  --color-brand-blue-soft: var(--brand-blue-soft);
+  --color-brand-orange-border: var(--brand-orange-border);
+  --color-brand-blue-light: var(--brand-blue-light);
 
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -63,6 +67,10 @@
   --brand-orange-light: #ff8a2a;
   --brand-blue: #35a7ff;
   --brand-blue-border: #1d4e6e;
+  --brand-blue-light: #7cc6ff;
+  --brand-blue-soft: #0a2233;
+  --brand-orange-soft: #2a1808;
+  --brand-orange-border: #5a2d08;
 }
 
 @layer base {
@@ -81,6 +89,10 @@
 
 @utility brand-gradient {
   background-image: linear-gradient(90deg, var(--brand-orange), var(--brand-orange-light) 45%, var(--brand-blue));
+}
+
+@utility brand-bar {
+  background-image: linear-gradient(90deg, var(--brand-orange) 0 50%, var(--brand-blue) 50% 100%);
 }
 
 @utility brand-gradient-text {

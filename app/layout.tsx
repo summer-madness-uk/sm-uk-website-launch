@@ -1,13 +1,13 @@
 import type { Metadata, Viewport } from 'next'
-import { Bricolage_Grotesque, DM_Sans } from 'next/font/google'
+import { Barlow, Barlow_Condensed } from 'next/font/google'
 import './globals.css'
 
-const bricolage = Bricolage_Grotesque({
+const barlowCondensed = Barlow_Condensed({
   subsets: ['latin'],
-  variable: '--font-bricolage',
+  variable: '--font-barlow-condensed',
   weight: ['600', '700', '800'],
 })
-const dmSans = DM_Sans({ subsets: ['latin'], variable: '--font-dm-sans' })
+const barlow = Barlow({ subsets: ['latin'], variable: '--font-barlow', weight: ['400', '500', '600', '700'] })
 
 export const metadata: Metadata = {
   title: 'Our new website is live | SM UK Social Enterprise',
@@ -28,7 +28,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en-GB" className={`${bricolage.variable} ${dmSans.variable} bg-background`}>
+    <html lang="en-GB" className={`${barlowCondensed.variable} ${barlow.variable} bg-background`}>
       <body className="antialiased">{children}</body>
     </html>
   )

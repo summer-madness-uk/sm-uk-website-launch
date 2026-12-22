@@ -37,7 +37,7 @@ export function ExploreCards() {
             >
               <span aria-hidden="true" className={`h-1.5 w-10 rounded-full ${card.accent}`} />
               <span className="flex items-start justify-between gap-3">
-                <span className="font-heading text-xl font-bold text-card-foreground text-balance md:text-2xl">{card.title}</span>
+                <span className="font-heading text-2xl font-bold uppercase tracking-wide text-card-foreground text-balance md:text-3xl">{card.title}</span>
                 <ArrowUpRight
                   aria-hidden="true"
                   className="mt-1 size-5 shrink-0 text-muted-foreground transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-foreground"
