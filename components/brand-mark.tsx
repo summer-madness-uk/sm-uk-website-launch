@@ -14,7 +14,7 @@ export function BrandMark({ priority = false }: { priority?: boolean }) {
       />
       <span className="flex flex-col leading-tight">
         <span className="font-heading text-2xl font-bold uppercase tracking-wide text-foreground">SM UK</span>
-        <span className="text-xs font-bold uppercase tracking-widest text-foreground">Social Enterprise</span>
+        <span className="text-xs font-bold uppercase tracking-widest text-foreground">Non Profit &amp; Social Enterprise</span>
       </span>
     </span>
   )

@@ -19,7 +19,7 @@ export function LaunchHero() {
         <div aria-hidden="true" className="brand-bar animate-rise h-1.5 w-40 [animation-delay:140ms] md:w-64" />
 
         <p className="animate-rise max-w-xl text-lg leading-relaxed text-foreground text-pretty [animation-delay:200ms] md:text-xl">
-          Explore SM UK Social Enterprise online, discover what we do, and find the latest updates in one place.
+          Explore SM UK Non Profit &amp; Social Enterprise online, discover what we do, and find the latest updates in one place.
         </p>
 
         <div className="animate-rise flex w-full flex-col gap-4 pt-2 [animation-delay:260ms] sm:w-auto sm:flex-row sm:items-center sm:gap-6">

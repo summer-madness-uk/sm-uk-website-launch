@@ -6,7 +6,7 @@ export function SiteHeader() {
   return (
     <header className="bg-background">
       <div className="mx-auto flex w-full max-w-6xl flex-col gap-4 px-5 py-4 md:px-8">
-        <a href={WEBSITE_URL} aria-label="SM UK Social Enterprise website" className="shrink-0 self-start">
+        <a href={WEBSITE_URL} aria-label="SM UK Non Profit & Social Enterprise website" className="shrink-0 self-start">
           <BrandMark priority />
         </a>
         <ServicePills label="SM UK services" />

@@ -4,7 +4,7 @@ import { BROADCAST_URL, WEBSITE_URL } from '@/lib/links'
 const cards = [
   {
     title: 'Discover SM UK',
-    body: 'Learn about SM UK Social Enterprise and the work we do.',
+    body: 'Learn about SM UK Non Profit & Social Enterprise and the work we do.',
     href: WEBSITE_URL,
     accent: 'bg-brand-orange',
   },

@@ -10,9 +10,9 @@ const barlowCondensed = Barlow_Condensed({
 const barlow = Barlow({ subsets: ['latin'], variable: '--font-barlow', weight: ['400', '500', '600', '700'] })
 
 export const metadata: Metadata = {
-  title: 'Our new website is live | SM UK Social Enterprise',
+  title: 'Our new website is live | SM UK Non Profit & Social Enterprise',
   description:
-    'Explore SM UK Social Enterprise online, discover what we do, and find the latest updates in one place.',
+    'Explore SM UK Non Profit & Social Enterprise online, discover what we do, and find the latest updates in one place.',
   icons: { icon: '/images/smuk-logo.jpg', apple: '/images/smuk-logo.jpg' },
 }
 
